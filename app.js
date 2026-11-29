@@ -1,4 +1,4 @@
-import c from './content.js?v=3';
+import c from './content.js?v=4';
 const el = (tag, value, cls) => {
   const node = document.createElement(tag);
   if (value) node.textContent = value;
@@ -74,13 +74,14 @@ for (const [label, value] of c.ledger) {
 }
 
 const receipts = section('stats');
+add(receipts, 'p', c.range);
 const band = add(receipts, 'div', '', 'grid band');
 for (const [number, label] of c.stats) {
   const card = add(band, 'div');
   add(card, 'strong', number);
   add(card, 'p', label);
 }
-lines(receipts, [c.ai]);
+
 comment(receipts, 1);
 main.insertBefore(receipts, ledger);
 const work = section('work');

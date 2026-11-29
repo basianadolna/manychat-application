@@ -48,20 +48,20 @@ export default {
   ],
   "stats": [
     [
-      "+$1.5M",
-      "Year-over-year revenue increase reported by a luxury golf resort within six months of fixing tracking and rebuilding Google, Meta, and programmatic campaigns."
+      "+$1.5M YoY",
+      "Client-reported revenue growth at a luxury golf resort six months after I fixed conversion tracking and rebuilt its Google, Meta, and programmatic campaigns."
     ],
     [
       "$3M+",
-      "Working media I managed across eight platforms."
+      "Working media I managed across eight ad platforms."
     ],
     [
-      "$80K/mo",
-      "Largest monthly spend I personally managed for one client, a global spirits brand."
+      "Up to $80K/mo",
+      "Paid media I personally managed for two brands in one global spirits portfolio while carrying about 11 accounts."
     ],
     [
       "Up to 35%",
-      "Increase in retention and customer lifetime value for a six-figure ecommerce brand after lead gen and lifecycle automation work."
+      "Increase in retention and customer lifetime value for a six-figure ecommerce brand after lead generation and lifecycle automation work."
     ]
   ],
   "ai": "I led a team AI platform evaluation and built the automated workflows that followed.",
@@ -164,7 +164,7 @@ export default {
     "who": "Who I am",
     "exhibit": "One thing I wanted to ask you",
     "ledger": "Who you’re looking for",
-    "stats": "The numbers",
+    "stats": "Receipts",
     "work": "What I’d do",
     "days": "What success looks like",
     "offer": "A few other things",
@@ -198,5 +198,6 @@ export default {
       "Hospitality and LinkedIn strategist",
       false
     ]
-  ]
+  ],
+  "range": "I’ve worked with startups, mid-market companies, and enterprise brands."
 };
