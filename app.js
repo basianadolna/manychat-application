@@ -55,6 +55,9 @@ function comment(block, index) {
 const who = section('who');
 lines(who, c.intro);
 comment(who, 0);
+const editing = add(who, "p", "", "tracked");
+add(editing, "del", "Dear Hiring Manager,");
+add(editing, "ins", "Hi, Manychat.");
 const exhibit = section('exhibit');
 add(exhibit, 'blockquote', c.story);
 lines(exhibit, c.exhibit);
@@ -69,7 +72,7 @@ for (const [label, value] of c.ledger) {
   add(row, 'th', label).scope = 'row';
   add(row, 'td', value);
 }
-comment(ledger, 1);
+
 const receipts = section('stats');
 const band = add(receipts, 'div', '', 'grid band');
 for (const [number, label] of c.stats) {
@@ -77,7 +80,9 @@ for (const [number, label] of c.stats) {
   add(card, 'strong', number);
   add(card, 'p', label);
 }
-lines(receipts, ['Every number here is mine and I can walk you through it, tool by tool.', c.ai]);
+lines(receipts, [c.ai]);
+comment(receipts, 1);
+main.insertBefore(receipts, ledger);
 const work = section('work');
 const list = add(work, 'dl');
 for (const [label, value] of c.work) {
@@ -85,7 +90,7 @@ for (const [label, value] of c.work) {
   add(list, 'dd', value);
 }
 const days = section('days');
-add(days, 'p', "You said not to apply if I don't know. I haven't seen your CRM, so here is what I do know.");
+add(days, 'p', "By day 90, Sales and I should agree on what counts as a qualified opportunity and be able to say which campaigns are bringing them in.");
 const roadmap = add(days, 'div', '', 'grid roadmap');
 for (const [period, heading, bullets] of c.days) {
   const card = add(roadmap, 'div');

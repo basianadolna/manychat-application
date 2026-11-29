@@ -67,3 +67,19 @@ th,td{padding:4px}
 .actions a{border:0;background:white;color:#21152d;padding:0}
 .actions a:first-child::after{content:" · basia@justbasiadigital.com"}
 }
+
+/* Shared-document styling */
+:root { background: #f4f2f6; color: #28232e; }
+.chrome { background: #f9f7fb; border-bottom-color: #ded7e5; position: sticky; top: 0; z-index: 2; }
+main { box-shadow: 0 1px 3px #32243c20; outline: 1px solid #e6dfe9; }
+h1, h2 { font-family: system-ui, sans-serif; letter-spacing: -.035em; }
+h1 { font-size: clamp(2rem,5vw,3.2rem); }
+h2 { font-size: clamp(1.35rem,3vw,1.85rem); }
+.tracked { display:flex; flex-wrap:wrap; gap:9px; font-size:.9rem; }
+.tracked del { color:#85233f; background:#fde7ed; padding:0 4px; }
+.tracked ins { color:#285941; background:#e0f3e6; padding:0 4px; }
+.comment { border:1px solid #dac8ea; border-radius:12px; background:#f8f1ff; }
+.band { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.band > div:nth-child(4) { background:#ffebbd; }
+@media(max-width:420px) { .band { grid-template-columns:1fr; } }
+@media print { main { outline:none; } .tracked { display:none; } }

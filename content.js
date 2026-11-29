@@ -4,13 +4,13 @@ export default {
   "name": "Basia Barbara Nadolna",
   "location": "Brooklyn, NY",
   "intro": [
-    "A growth marketer who spent five years as the person you now sell to. I ran paid media for brands from the agency side: $3M+ in working media, eight platforms, hands on. I have also been the creator on the other end of the brief. Your new product sits between two chairs. I have sat in both.",
-    "But more specifically: I connect the dots. Funnels, channels, moments, automation. It is a framework. It has a name. I have so far resisted giving it a mascot."
+    "Hi, Manychat. I was going to write a cover letter. Then you left the doc open.",
+    "I’ve managed $3M+ in working media across eight platforms. I’ve also been the person posting the Reel and replying to the DMs. When you sell to brands, both people have to get something out of the deal."
   ],
   "story": "A creator's story, paraphrased: Please stop commenting OLIVE. My Manychat free trial ended and now I have to send these by hand.",
   "exhibit": [
-    "That is a creator with so much demand they are asking it to stop. Then the trial ended. That is a leaking bucket, and I found it before my first day.",
-    "One question I do not know the answer to: when a brand runs a campaign, who pays for the creator's seat? If it is the creator, this story is your problem too."
+    "People kept commenting OLIVE. The creator’s trial expired, so every new comment meant another DM she had to send herself.",
+    "My first question for Manychat for Brands: when a brand briefs ten creators for a launch, who pays for their automation? I’d test whether putting it in the campaign budget gets more creators live and gives the brand a reason to run the next campaign."
   ],
   "ledger": [
     [
@@ -23,41 +23,45 @@ export default {
     ],
     [
       "Filled pipelines",
-      "Fewer B2B pipeline receipts than consumer revenue ones. Telling you first, so you do not have to dig."
+      "I’ve run lead gen for B2B and consumer clients. At Manychat, I’d start with brands whose creators already use the product and track how many turn into qualified opportunities."
     ],
     [
       "Built and scaled B2B marketing teams",
-      "Team scaled: zero to one. Technically infinite growth. Plus agency partners. My hiring plan is in the 90 days below."
+      "I hired my first teammate and worked with agency partners. I’d make the next hires based on where deals keep getting stuck."
     ],
     [
       "Brand AND demand",
-      "My whole method is that they are the same funnel seen from two ends."
+      "I’ve worked on the positioning, bought the media, and built the follow-up. I want to know where people drop off after the click."
     ],
     [
       "Also product marketing",
-      "Yeesh, fair. I have launched products for clients and for my own company."
+      "I’ve launched products for clients and for my own company. That’s meant figuring out what people will pay for and getting the first version in front of them."
     ],
     [
       "Unreasonably ambitious",
-      "I built you a website instead of a cover letter. Yes."
+      "I made a website for a single job application. Calling it research."
     ],
     [
       "Kind, always",
-      "Also touchy about this one."
+      "I’d rather find out why someone missed a deadline than make them dread the next meeting."
     ]
   ],
   "stats": [
     [
-      "$3M+",
-      "Working media managed. Media spend only."
-    ],
-    [
-      "8",
-      "Ad platforms, hands on."
-    ],
-    [
       "+$1.5M",
-      "Revenue in two months for a luxury golf resort client, from reworked ads. Booking window extended about three months. $2,500 average order value."
+      "Year-over-year revenue increase reported by a luxury golf resort within six months of fixing tracking and rebuilding Google, Meta, and programmatic campaigns."
+    ],
+    [
+      "$3M+",
+      "Working media I managed across eight platforms."
+    ],
+    [
+      "$80K/mo",
+      "Largest monthly spend I personally managed for one client, a global spirits brand."
+    ],
+    [
+      "Up to 35%",
+      "Increase in retention and customer lifetime value for a six-figure ecommerce brand after lead gen and lifecycle automation work."
     ]
   ],
   "ai": "I led a team AI platform evaluation and built the automated workflows that followed.",
@@ -68,7 +72,7 @@ export default {
     ],
     [
       "Build scalable growth systems",
-      "I am also legally required to write \"scalable\" once. There."
+      "Give Sales one place to see which brands already work with Manychat creators, which campaigns ran, and who should follow up."
     ],
     [
       "Create demand and grow pipeline",
@@ -76,15 +80,15 @@ export default {
     ],
     [
       "Mine the Manychat ecosystem",
-      "Every brand whose creators already run Manychat, ranked. That list is the pipeline."
+      "Start with brands whose creators already use Manychat. Ask what they did with the conversations after the campaign ended."
     ],
     [
       "Help Sales win",
-      "I owned client relationships for five years. I build the deck that survives the call."
+      "Sit in on sales calls. Write down the questions that keep coming up. Fix the pitch where it gets stuck."
     ],
     [
       "Build a team worthy of Manychat",
-      "First two roles, in order, with reasons. See days 61 to 90."
+      "My first two candidates for the org chart: demand gen to run tests and product marketing to turn customer interviews into a pitch Sales can use. The call notes will tell me who goes first."
     ],
     [
       "One more qualification",
@@ -127,20 +131,20 @@ export default {
     "🎨 I paint and run a small creative company. It is why I understand creators.",
     "🤝 I don't want to work with miserable people, period."
   ],
-  "fine": "Client names are withheld because NDAs are real and so is being kind. This page is an application. It is not affiliated with Manychat. Yet.",
-  "close": "Thank you for writing a job description a person would want to answer. I would love to talk.",
+  "fine": "Client names are withheld. This is Basia’s application for Manychat.",
+  "close": "Thanks for making this fun to answer. I’d love to talk about what you’re building for brands.",
   "comments": [
     [
-      "A real copywriter",
-      "TIktok → TikTok. “allow influencer marketers manage” → “allow influencer marketers to manage.” No charge for these two."
+      "Basia",
+      "Left a comment on the application instead of attaching a cover letter. Seems on brand."
     ],
     [
       "Legal",
-      "We checked the math. It is technically correct, which is the worst kind of correct."
+      "Working media is what went into the platforms. The resort’s figure came from the client."
     ],
     [
-      "Legal",
-      "She declined to invent a pipeline target for a company she does not work at yet. We found this suspicious, then reassuring."
+      "Basia",
+      "If Sales and I count different things as pipeline, we’ll spend Friday debating the spreadsheet. I’d like my Fridays back."
     ]
   ],
   "history": [
@@ -151,19 +155,19 @@ export default {
     "v1: \"Dear Hiring Manager\""
   ],
   "typing": [
-    "Definitely not Legal is typing…",
+    "Basia is editing…",
     "Anonymous Horse is viewing",
     "Basia is refreshing her inbox"
   ],
   "labels": {
     "status": "All changes saved. Mostly.",
     "who": "Who I am",
-    "exhibit": "Exhibit A: How I heard about you",
-    "ledger": "Who you’re looking for (and where I stand)",
-    "stats": "Receipts",
+    "exhibit": "One thing I wanted to ask you",
+    "ledger": "Who you’re looking for",
+    "stats": "The numbers",
     "work": "What I’d do",
     "days": "What success looks like",
-    "offer": "What I offer",
+    "offer": "A few other things",
     "fine": "The following print is super fine:",
     "interview": "Interview",
     "share": "Send to someone who is hiring",
