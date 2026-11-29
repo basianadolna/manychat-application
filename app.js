@@ -1,4 +1,4 @@
-import c from './content.js?v=2';
+import c from './content.js?v=3';
 const el = (tag, value, cls) => {
   const node = document.createElement(tag);
   if (value) node.textContent = value;

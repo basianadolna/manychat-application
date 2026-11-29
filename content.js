@@ -5,7 +5,7 @@ export default {
   "location": "Brooklyn, NY",
   "intro": [
     "Hi, Manychat. I was going to write a cover letter. Then you left the doc open.",
-    "I’ve managed $3M+ in working media across eight platforms. I’ve also been the person posting the Reel and replying to the DMs. When you sell to brands, both people have to get something out of the deal."
+    "I’ve bought the media for brands. I’ve also been the person posting the Reel and replying to the DMs. When you sell to brands, both people have to get something out of the deal."
   ],
   "story": "A creator's story, paraphrased: Please stop commenting OLIVE. My Manychat free trial ended and now I have to send these by hand.",
   "exhibit": [
@@ -19,7 +19,7 @@ export default {
     ],
     [
       "Created demand",
-      "$3M+ in working media across Meta, TikTok, YouTube, Pinterest, Google, Microsoft, StackAdapt, and ChatGPT Ads. Media spend only."
+      "I’ve bought media hands-on across Meta, TikTok, YouTube, Pinterest, Google, Microsoft, StackAdapt, and ChatGPT Ads."
     ],
     [
       "Filled pipelines",
@@ -131,8 +131,8 @@ export default {
     "🎨 I paint and run a small creative company. It is why I understand creators.",
     "🤝 I don't want to work with miserable people, period."
   ],
-  "fine": "Client names are withheld. This is Basia’s application for Manychat.",
-  "close": "Thanks for making this fun to answer. I’d love to talk about what you’re building for brands.",
+  "fine": "Client names are withheld because NDAs are real and so is being kind. This page is an application. It is not affiliated with Manychat. Yet.",
+  "close": "Thank you for writing a job description a person would want to answer. I would love to talk.",
   "comments": [
     [
       "Basia",
