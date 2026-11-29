@@ -68,7 +68,7 @@ del{color:var(--del)} .doctitle ins{color:var(--ins);text-decoration:none}
 .row:last-child .content{border-bottom:1px solid var(--line);padding-bottom:72px}
 .notes{padding-top:10px;display:flex;flex-direction:column;gap:8px;min-width:0}
 h1{font-size:23pt;font-weight:400;margin:0 0 4px;line-height:1.2}
-h2{font-size:11pt;font-weight:700;letter-spacing:.02em;margin:18px 0 6px;scroll-margin-top:150px}
+h2{font-size:10.5pt;font-weight:700;letter-spacing:.06em;margin:26px 0 9px;scroll-margin-top:150px;color:#444}
 p{margin:0 0 9px}
 ul{margin:0 0 9px;padding-left:22px}
 li{margin:0 0 5px}
@@ -84,7 +84,11 @@ mark{background:var(--mark);color:inherit;padding:1px 0}
 .cta{margin:14px 0 8px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .cta .links{font-size:10pt;color:var(--muted)}
 
-.lead-in{font-size:12pt;line-height:1.4;margin:12px 0 14px}
+.lead-in{font-size:12.5pt;line-height:1.38;margin:14px 0 16px;font-weight:700}
+.lines p{margin:0 0 9px;line-height:1.45}
+.lines p:last-child{margin-bottom:0}
+.big-lines p{font-size:11pt;margin:0 0 7px}
+.lines b{color:#111}
 .pts p{margin:0 0 6px}
 .meta{color:var(--muted);font-size:10pt;margin:0 0 4px}
 .entry{margin:0 0 12px}
@@ -230,12 +234,12 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
       <h1>B2B Marketing Director</h1>
       <p class="byline">Basia Barbara Nadolna</p>
       <p><b>Location:</b> <span data-a="loc"><del>New York, NY</del> <ins>Brooklyn, NY</ins></span>. Hybrid, happily.</p>
-      <p>Hi, Manychat. Your job description is a shared doc, so I skipped the cover letter and left suggestions.</p>
-      <p class="lead-in"><mark data-a="pitch">I buy media for brands, and I’m also the creator brands pitch.</mark> That’s both sides of Manychat for Brands in one person.</p>
-      <div class="pts">
-        <p><b>$3M+ in ad spend alone,</b> across eight platforms. Growth was the wider job.</p>
-        <p><b>Five roles in five years,</b> coordinator to Sr. Strategist &amp; Innovation Lead.</p>
-        <p><b>100 qualified leads a month,</b> the B2B pipeline number I own right now.</p>
+      <p>Hi, Manychat. Your job description is a shared doc, so I left suggestions.</p>
+      <p class="lead-in"><mark data-a="pitch">I buy media for brands. I’m also the creator brands pitch.</mark><br>Both sides of Manychat for Brands, in one person.</p>
+      <div class="lines big-lines">
+        <p><b>$3M+ in ad spend.</b> Eight platforms. Growth was the wider job.</p>
+        <p><b>Five roles in five years.</b> Coordinator to Sr. Strategist &amp; Innovation Lead.</p>
+        <p><b>100 qualified leads a month.</b> The B2B pipeline number I own right now.</p>
       </div>
     </div>
     <aside class="notes" aria-label="Comments on the introduction">
@@ -258,10 +262,12 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
   <div class="row" data-section="short_version">
     <div class="content">
       <h2><ins data-a="short">THE SHORT VERSION</ins></h2>
-      <p><b>The buyer.</b> Whoever owns creator program ROI at a brand. I’ve sat on both sides of that brief.</p>
-      <p><b>The message.</b> You already pay creators for attention. Now see what it turned into, and who earned it.</p>
-      <p><b>The motion.</b> Start with brands whose creators already run Manychat. The automation is live on the creator side, so their first campaign is a switch to flip, not a build.</p>
-      <p><b>Why it sticks.</b> Nobody keeps paying for a tool. They keep paying for what keeps making them money. Help creators sustain the volume and brands have a reason to fund it.</p>
+      <div class="lines">
+        <p><b>The buyer.</b> Whoever owns creator ROI at a brand. I’ve been on both sides of that brief.</p>
+        <p><b>The message.</b> You already pay for attention. Now see what it turned into, and who earned it.</p>
+        <p><b>The motion.</b> Start with brands whose creators already run Manychat. Their first campaign is a switch to flip.</p>
+        <p><b>Why it sticks.</b> Nobody keeps paying for a tool. They keep paying for what keeps making them money.</p>
+      </div>
     </div>
     <aside class="notes" aria-label="Comments on the short version">
       <div class="card sug" data-for="short">
@@ -272,24 +278,16 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
     </aside>
   </div>
 
-  <div class="row" data-section="who_i_am">
-    <div class="content">
-      <h2>WHO <del>WE ARE</del> <ins>I AM</ins><span class="caret" aria-hidden="true"><i>Basia</i></span></h2>
-      <p>I reached Sr. Strategist &amp; Innovation Lead after five roles in five years at a performance marketing agency, running growth end to end for B2B and consumer brands. Now I run Just Basia Digital, a fractional growth practice.</p>
-      <p>I’ve helped grow companies with five-figure marketing budgets and companies with six-figure ones. I don’t discriminate. Each comes with its own challenges.</p>
-    </div>
-    <aside class="notes" aria-label="Comments on Who I am">
-    </aside>
-  </div>
-
   <div class="row" data-section="where_i_fit">
     <div class="content">
       <h2>WHO <del>WE’RE</del> <ins>YOU’RE</ins> LOOKING FOR <ins>(AND WHERE I FIT)</ins></h2>
-      <p><b>Built brands.</b> Positioning and launches for B2B and consumer clients. Three of my own from the name up: a consultancy, a framework called Connect the Dots, and a live masterclass with part two on the way.</p>
-      <p><b>Created demand.</b> Hands-on across Meta, TikTok, YouTube, Pinterest, Google, Microsoft, LinkedIn, StackAdapt and ChatGPT Ads.</p>
-      <p><b>Been the creator.</b> @basianadolna. I only partner with brands I’ve used for three months or more, so I know what a brief looks like from the receiving end.</p>
-      <p><b><span data-a="pipeline">Filled pipelines.</span></b> For B2B: a CRM built from scratch, list-based ABM across LinkedIn, email and programmatic, live dashboards shared with the BDR team, leads routed to reps in real time, and a weekly sync on call quality. Earlier, HubSpot demand gen at a B2B fintech SaaS.</p>
-      <p><b>Obsessed over product.</b> I’ve worked with web dev teams, and I care about the product piece and the whole UX. A product that’s easy to use is easier to distribute. And unless we help customers stay, we’re leaving opportunity on the table.</p>
+      <div class="lines">
+        <p><b>Built brands.</b> Positioning and launches, B2B and consumer. Three of my own.</p>
+        <p><b>Created demand.</b> Hands-on across nine ad platforms.</p>
+        <p><b>Been the creator.</b> @basianadolna. I know what a brief looks like from the receiving end.</p>
+        <p><b><span data-a="pipeline">Filled pipelines.</span></b> CRM from scratch. ABM across LinkedIn, email and programmatic. Live dashboards for the BDR team.</p>
+        <p><b>Obsessed over product.</b> Easy to use is easier to distribute. Unless we help them stay, we leave money on the table.</p>
+      </div>
     </div>
     <aside class="notes" aria-label="Comments on Where I fit">
       <div class="card" data-for="pipeline">
@@ -299,10 +297,28 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
     </aside>
   </div>
 
+  <div class="row" data-section="who_i_am">
+    <div class="content">
+      <h2>WHO <del>WE ARE</del> <ins>I AM</ins><span class="caret" aria-hidden="true"><i>Basia</i></span></h2>
+      <div class="lines">
+        <p>Sr. Strategist &amp; Innovation Lead, after five roles in five years at a performance agency.</p>
+        <p>Now Just Basia Digital, a fractional growth practice.</p>
+        <p>Five-figure budgets and six-figure ones. Each has its own problems.</p>
+      </div>
+    </div>
+    <aside class="notes" aria-label="Comments on Who I am">
+    </aside>
+  </div>
+
   <div class="row" data-section="teammate">
     <div class="content">
       <h2>YOUR FUTURE TEAMMATE<del>S</del></h2>
-      <p>I’d bring Product the setup steps people stumble on, ask Customer Success what they find themselves explaining twice, and <span data-a="silence">sit in on Sales calls</span> to hear how buyers describe the problem in their own words. Then I’d get those teams in one room to decide what we fix in the pitch, onboarding, or product.</p>
+      <div class="lines">
+        <p>Product gets the setup steps people stumble on.</p>
+        <p>Customer Success gets asked what they explain twice.</p>
+        <p>Sales gets me <span data-a="silence">in the room</span>, hearing how buyers say it.</p>
+        <p>Then all three decide what we fix.</p>
+      </div>
     </div>
     <aside class="notes" aria-label="Comments on Your future teammate">
       <div class="card" data-for="silence">
@@ -315,11 +331,14 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
   <div class="row" data-section="why">
     <div class="content">
       <h2>WHY <del>YOU’LL</del> <ins>I’LL</ins> LIKE IT HERE</h2>
-      <p>Because I already have a question for you.</p>
-      <p class="quote">A creator’s story, paraphrased: please stop commenting OLIVE. My free trial ended and now I have to send these by hand.</p>
-      <p>Full disclosure: I signed up for Manychat this week, for my own pre-order launch. So I’m also your newest user. Ask me how onboarding went.</p>
-      <p>That creator had momentum and no reason to pay yet. <span data-a="test">My test:</span> extend the trial, then go half price, and see if that carries her to the next step. By then the momentum is working and she has put some money in.</p>
-      <p>A discount only buys time, though. She won’t stay unless we help her sustain the volume on the side that makes her money. That’s the part I’d build. And when a brand briefs ten creators for a launch, I’d put their automation in the campaign budget.</p>
+      <p>I already have a question for you.</p>
+      <p class="quote">Please stop commenting OLIVE. My free trial ended and now I have to send these by hand.</p>
+      <div class="lines">
+        <p>Full disclosure: I signed up this week, for my own pre-order launch. Ask me how onboarding went.</p>
+        <p><span data-a="test">My test:</span> extend her trial, then half price. See if momentum carries her.</p>
+        <p>But a discount only buys time. She stays if we help her sustain the volume that pays her.</p>
+        <p>And when a brand briefs ten creators, their automation goes in the campaign budget.</p>
+      </div>
     </div>
     <aside class="notes" aria-label="Comments on Why I'll like it here">
       <div class="card" data-for="test">
@@ -332,10 +351,12 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
   <div class="row" data-section="what_ill_do">
     <div class="content">
       <h2>WHAT <del>YOU’LL</del> <ins>I’LL</ins> DO</h2>
-      <p><b>By day 30: find the leaks.</b> Pull the data we already have. Where deals stall, where campaign setup drops off, what people keep asking Support. Talk to 20 people who buy, sell, or quit this product. Agree with Sales on what a qualified lead is. In writing.</p>
-      <p><b>By day 60: patch the two biggest.</b> Run a <span data-a="pizza">“bring a friend to work for pizza”</span> workshop. Hand people who are new to Manychat for Brands a campaign to set up and ask them to think out loud while Sales, Product and Customer Success watch. Every time someone leans over and says, “Oh, what that means is…,” write down the exact step. Then put three demand tests in market, each with a budget and a kill date.</p>
-      <p><b>By day 90: commit.</b> A revised pitch and onboarding, tested with brands whose creators already use Manychat. A pipeline number I will sign, built on your baseline. A hiring plan. A retention play with Product and Customer Success, because filling a leaking bucket is just expensive.</p>
-      <p><b>One more qualification.</b> <button class="horsebtn" data-horse data-track="horse_run" data-label="qualification_line">Horse experience: <span data-horse-count>none</span>.</button> Unusually willing to learn.</p>
+      <div class="lines">
+        <p><b>Day 30. Find the leaks.</b> Where deals stall. Where setup drops off. Twenty conversations. A qualified lead, defined in writing.</p>
+        <p><b>Day 60. Patch the two biggest.</b> A <span data-a="pizza">“bring a friend to work for pizza”</span> workshop: new users set up a campaign out loud while Sales, Product and Customer Success watch. Then three demand tests, each with a kill date.</p>
+        <p><b>Day 90. Commit.</b> Revised pitch and onboarding. A pipeline number I sign. A hiring plan. A retention play.</p>
+        <p><button class="horsebtn" data-horse data-track="horse_run" data-label="qualification_line">Horse experience: <span data-horse-count>none</span>.</button> Unusually willing to learn.</p>
+      </div>
     </div>
     <aside class="notes" aria-label="Comments on What I'll do">
       <div class="card" data-for="pizza">
@@ -352,18 +373,12 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
   <div class="row" data-section="receipts">
     <div class="content">
       <h2>WHAT SUCCESS <del>LOOKS</del> <ins>LOOKED</ins> LIKE</h2>
-      <p>You say creator marketing deserves receipts. So does a marketing hire.</p>
-      <div class="entry">
-        <p><b>Consumer brand, my client today.</b></p>
-        <p class="meta">Meta, Google, email and SMS. About $5K a month on Meta at baseline, about $4K in one peak-season week. Fall 2026.</p>
-        <p>Before: no live email sign-up form, and a welcome flow earning nothing. After: about 350 sign-ups in one week, online sales nearly doubled week over week on a product launch, email flows alone brought in more than that week’s entire ad spend, and blended return on paid spend above 5x.</p>
+      <div class="lines">
+        <p><b>Consumer brand, my client today.</b> No email capture. Welcome flow earning nothing.</p>
+        <p>Six weeks later: about 350 sign-ups in one week, online sales nearly doubled, flows out-earned the entire ad budget, 5x blended return.</p>
+        <p><b>Fintech startup, 90-day pilot.</b> I wrote the plan. I own the number: 100 qualified leads a month by day 90.</p>
+        <p class="meta">The agency-era numbers come with me to the interview. NDAs are real.</p>
       </div>
-      <div class="entry">
-        <p><b>Fintech startup, 90-day pilot.</b></p>
-        <p class="meta">Go-to-market plan, audiences, content and UX flow. Started fall 2026.</p>
-        <p>I wrote the plan and I own the number: 100 qualified leads a month by day 90. Ask me how it’s going.</p>
-      </div>
-      <p>The agency-era numbers come with me to the interview. NDAs are real.</p>
     </div>
     <aside class="notes" aria-label="Comments on What success looked like">
     </aside>
@@ -372,10 +387,13 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
   <div class="row" data-section="build">
     <div class="content">
       <h2><del>TO SHINE IN THIS ROLE</del> <ins>HOW I’D BUILD IT</ins></h2>
-      <p>I’ve managed a direct report and outside partners, mentored an intern, taught paid media, CRM and analytics in a digital marketing bootcamp, and run live masterclasses so client teams can run the playbook without me.</p>
-      <p>At Manychat I’d work alongside the teams already there and watch where the same work keeps piling up. That’s the first hire. My two candidates for the org chart: demand gen to run tests, and product marketing to turn customer interviews into a pitch Sales can use. The call notes will tell me who goes first.</p>
-      <p><b>Unreasonably ambitious?</b> I made a website for a single job application. Calling it research.</p>
-      <p><b>Kind, always.</b> I’d rather find out why someone missed a deadline than make them dread the next meeting.</p>
+      <div class="lines">
+        <p>I’ve managed a direct report, outside partners and an intern. I taught paid media in a bootcamp. I run masterclasses so teams stop needing me.</p>
+        <p><b>First hire:</b> wherever the same work keeps piling up.</p>
+        <p><b>Then:</b> demand gen to run tests, product marketing to turn interviews into a pitch Sales can use.</p>
+        <p><b>Unreasonably ambitious?</b> I built a website for one job application.</p>
+        <p><b>Kind, always.</b> I’d rather ask why a deadline slipped than make someone dread the meeting.</p>
+      </div>
     </div>
     <aside class="notes" aria-label="Comments on How I'd build it">
     </aside>
@@ -384,11 +402,13 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
   <div class="row" data-section="offer">
     <div class="content">
       <h2>WHAT <del>WE</del> <ins>I</ins> OFFER <ins>BACK</ins></h2>
-      <p>📚 <b>Your professional development budget.</b> I’ll spend it, then teach the team what I learned.</p>
-      <p>🤖 <b>Your AI tools from day one.</b> Already how I work. I built the reporting agents that cut my team’s reporting time in half.</p>
-      <p>🪴 <b>Your hybrid setup.</b> Brooklyn is right there. I’ll be in.</p>
-      <p>🍕 <b>Your meals and snacks.</b> I’m bringing the pizza.</p>
-      <p>Thank you for writing a job description a person would want to answer. I would love to talk.</p>
+      <div class="lines">
+        <p>📚 <b>Your development budget.</b> I’ll spend it, then teach the team.</p>
+        <p>🤖 <b>Your AI tools.</b> Already how I work.</p>
+        <p>🪴 <b>Your hybrid setup.</b> Brooklyn is right there.</p>
+        <p>🍕 <b>Your snacks.</b> I’m bringing the pizza.</p>
+      </div>
+      <p>Thank you for writing a job description a person would want to answer.</p>
       <div class="cta">
         <a class="btn primary" href="https://calendly.com/basia-nadolna/30-minute-call?utm_source=manychatapp&utm_medium=application&utm_campaign=final_final_v8" target="_blank" rel="noopener" title="Edit access is granted on arrival." data-track="schedule_interview" data-label="footer_button">Schedule the interview</a>
         <span class="links"><a href="https://www.linkedin.com/in/barbaranadolna" target="_blank" rel="noopener" data-track="outbound" data-label="linkedin">LinkedIn</a> · <a href="mailto:basia@justbasiadigital.com?subject=FINAL_final_v8" data-track="outbound" data-label="email">Email</a></span>
