@@ -40,6 +40,7 @@ button{font:inherit;cursor:pointer}
 .docicon::after{top:22px;right:12px}
 .titlewrap{min-width:0;flex:1}
 .doctitle{font-size:18px;line-height:1.25;margin:0;font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.t-short{display:none}
 .doctitle .anchor{background:#fff3c4;border-bottom:2px solid #f2c200}
 del{color:var(--del)} .doctitle ins{color:var(--ins);text-decoration:none}
 .saved{color:var(--muted);font-size:12px}
@@ -117,6 +118,8 @@ mark{background:var(--mark);color:inherit;padding:1px 0}
 @keyframes blink{50%{background:transparent}}
 .horsebtn{font:inherit;color:inherit;background:#fff3c4;border-radius:0;border-width:0 0 2px;border-style:solid;border-color:#f2c200;padding:0;cursor:pointer}
 button.av{border:2px solid var(--canvas);padding:0;cursor:pointer}
+.fab-short{display:none}
+@media (max-width:560px){.fab-long{display:none}.fab-short{display:inline}}
 .fab{position:fixed;right:18px;bottom:18px;z-index:30;background:#dbe9ff;color:#0b3d91;border-radius:16px;padding:12px 16px;font-weight:700;font-size:13px;text-decoration:none;box-shadow:0 2px 8px rgba(60,64,67,.3)}
 .track{position:fixed;left:0;right:0;bottom:0;height:0;z-index:25;pointer-events:none}
 .runner{position:absolute;bottom:10px;left:-70px;font-size:44px;line-height:1;animation:run var(--dur,2600ms) linear forwards}
@@ -162,6 +165,17 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
   h1{font-size:20pt}
 }
 @media (max-width:560px){
+  .menus,.typing{display:none}
+  .tools{margin:4px 8px 6px;padding:4px 10px}
+  .bar{padding:7px 12px 4px}
+  .doctitle{font-size:15px}
+  .t-long{display:none}
+  .t-short{display:inline}
+  .fab{font-size:12px;padding:9px 12px;right:10px;bottom:10px}
+  .card{padding:7px 9px;font-size:11.5px}
+  .card .who{margin-bottom:2px}
+  .notes{padding:2px 18px 10px 26px;gap:7px}
+  h2{margin-top:14px}
   .row{grid-template-columns:minmax(0,1fr);gap:0}
   .content{padding:4px 22px 6px}
   .row:first-child .content{padding-top:26px}
@@ -184,7 +198,7 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
   <div class="bar">
     <span class="docicon" aria-hidden="true"></span>
     <div class="titlewrap">
-      <p class="doctitle">B2B Marketing Director: <del>JD</del> <ins>Reply</ins> (FINAL_final_<del>v7</del><ins>v8</ins>)</p>
+      <p class="doctitle"><span class="t-long">B2B Marketing Director: <del>JD</del> <ins>Reply</ins> (FINAL_final_<del>v7</del><ins>v8</ins>)</span><span class="t-short">FINAL_final_<del>v7</del><ins>v8</ins>. The reply.</span></p>
       <span class="saved">All changes saved.</span>
     </div>
     <div class="people">
@@ -208,7 +222,6 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
       <a class="btn small" id="acceptAll" href="https://calendly.com/basia-nadolna/30-minute-call?utm_source=manychatapp&utm_medium=application&utm_campaign=final_final_v8" target="_blank" rel="noopener" data-track="accept_all" data-label="toolbar">Accept all</a>
     </span>
   </div>
-  <div class="typing" id="typing" aria-hidden="true">Basia is editing…</div>
 </header>
 
 <main class="canvas" id="doc">
@@ -282,7 +295,7 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
   <div class="row" data-section="where_i_fit">
     <div class="content">
       <h2>WHO <span data-a="fit"><del>WE’RE</del> <ins>YOU’RE</ins></span> LOOKING FOR <ins data-a="fit">(AND WHERE I FIT)</ins></h2>
-      <p><b>Built brands.</b> Positioning and launches for B2B and consumer clients. Three of my own <span class="anchor" data-a="copy">from the name up</span>: a consultancy, a framework called Connect the Dots, and a live masterclass with part two on the way.</p>
+      <p><b>Built brands.</b> Positioning and launches for B2B and consumer clients. Three of my own from the name up: a consultancy, a framework called Connect the Dots, and a live masterclass with part two on the way.</p>
       <p><b>Created demand.</b> Hands-on across Meta, TikTok, YouTube, Pinterest, Google, Microsoft, LinkedIn, StackAdapt and ChatGPT Ads.</p>
       <p><b>Been the creator.</b> @basianadolna. I only partner with brands I’ve used for three months or more, so I know what a brief looks like from the receiving end.</p>
       <p><b><span class="anchor" data-a="pipeline">Filled pipelines.</span></b> For B2B: a CRM built from scratch, list-based ABM across LinkedIn, email and programmatic, live dashboards shared with the BDR team, leads routed to reps in real time, and a weekly sync on call quality. Earlier, HubSpot demand gen at a B2B fintech SaaS. Right now I own the pipeline number on a fintech startup’s 90-day pilot.</p>
@@ -294,10 +307,6 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
         <div class="who"><span class="dot me">BN</span>Basia Barbara Nadolna</div>
         <p class="what">Replace: <s>“WE’RE”</s> with <b>“YOU’RE”</b>. Add: <b>“(AND WHERE I FIT)”</b></p>
         <div class="acts"><button data-accept data-track="accept_suggestion" data-label="fit">Accept</button><button data-reject data-track="reject_suggestion" data-label="fit">Reject</button></div>
-      </div>
-      <div class="card" tabindex="0" data-for="copy">
-        <div class="who"><span class="dot me">BN</span>Basia <small>re: the copywriter you mentioned</small></div>
-        <p>Hi.</p>
       </div>
       <div class="card" tabindex="0" data-for="pipeline">
         <div class="who"><span class="dot me">BN</span>Basia</div>
@@ -352,7 +361,7 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
       <p><b>By day 30: find the leaks.</b> Pull the data we already have. Where deals stall, where campaign setup drops off, what people keep asking Support. Talk to 20 people who buy, sell, or quit this product. Agree with Sales on what a qualified lead is. In writing.</p>
       <p><b>By day 60: patch the two biggest.</b> Run a <span class="anchor" data-a="pizza">“bring a friend to work for pizza”</span> workshop. Hand people who are new to Manychat for Brands a campaign to set up and ask them to think out loud while Sales, Product and Customer Success watch. Every time someone leans over and says, “Oh, what that means is…,” write down the exact step. Then put three demand tests in market, each with a budget and a kill date.</p>
       <p><b>By day 90: commit.</b> A revised pitch and onboarding, tested with brands whose creators already use Manychat. A pipeline number I will sign, built on your baseline. A hiring plan. A retention play with Product and Customer Success, because filling a leaking bucket is just expensive.</p>
-      <p><b>One more qualification.</b> <button class="anchor horsebtn" data-a="horse" data-horse data-track="horse_run" data-label="qualification_line">Horse experience: <span data-horse-count>none</span>.</button> Unusually willing to learn.</p>
+      <p><b>One more qualification.</b> <button class="anchor horsebtn" data-horse data-track="horse_run" data-label="qualification_line">Horse experience: <span data-horse-count>none</span>.</button> Unusually willing to learn.</p>
     </div>
     <aside class="notes" aria-label="Comments on What I'll do">
       <div class="card sug" data-sug="do" tabindex="0" data-for="do">
@@ -367,10 +376,6 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
           <div class="who"><span class="dot hr">HR</span>HR <small>(imaginary, mine)</small></div>
           <p>We will have gluten free, lactose free, and vegan options. <span class="resolved">Resolved.</span></p>
         </div>
-      </div>
-      <div class="card" tabindex="0" data-for="horse">
-        <div class="who"><span class="dot horse">🐴</span>Anonymous Horse</div>
-        <p>👀</p>
       </div>
     </aside>
   </div>
@@ -479,7 +484,7 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
   </div>
 </dialog>
 
-<a class="fab" href="https://calendly.com/basia-nadolna/30-minute-call?utm_source=manychatapp&utm_medium=application&utm_campaign=final_final_v8" target="_blank" rel="noopener" data-track="request_edit_access" data-label="floating_button">✎ Request edit access</a>
+<a class="fab" href="https://calendly.com/basia-nadolna/30-minute-call?utm_source=manychatapp&utm_medium=application&utm_campaign=final_final_v8" target="_blank" rel="noopener" data-track="request_edit_access" data-label="floating_button"><span class="fab-long">✎ Request edit access</span><span class="fab-short">✎ Request access</span></a>
 <div class="track" id="track" aria-hidden="true"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -582,11 +587,6 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
     marks.forEach(function(m){ if (pct >= m && !hit[m]){ hit[m] = 1; dl.push({event:'v8_scroll', v8_depth:m}); } });
   }, {passive:true});
 
-  // presence line
-  var lines = ['Basia is editing…','Anonymous Horse is viewing','Basia is refreshing her inbox'], i = 0, el = document.getElementById('typing');
-  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-    setInterval(function(){ i = (i + 1) % lines.length; el.textContent = lines[i]; }, 4200);
-  }
 })();
 </script>
 </body>
