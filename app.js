@@ -21,6 +21,9 @@ const versions = add(file, 'ul', '', 'versions');
 for (const version of c.history) add(versions, 'li', version);
 add(nav, 'span', 'Edit    View    Insert    Format    Tools    Help', 'menu');
 add(nav, 'small', c.labels.status, 'saved');
+const toolbar = add(chrome, 'div', '', 'document-tools');
+add(toolbar, 'span', 'Reading view');
+add(toolbar, 'span', 'Suggested edits visible');
 const main = add(document.body, 'main');
 add(main, 'p', 'Application for Manychat', 'kicker');
 add(main, 'h1', 'B2B Marketing Director');
@@ -53,11 +56,14 @@ function comment(block, index) {
   });
 }
 const who = section('who');
-lines(who, c.intro);
-comment(who, 0);
 const editing = add(who, "p", "", "tracked");
 add(editing, "del", "Dear Hiring Manager,");
-add(editing, "ins", "Hi, Manychat.");
+const greeting = add(editing, 'ins', 'Hi, Manychat.');
+greeting.appendChild(el('span', '', 'live-caret')).setAttribute('aria-hidden', 'true');
+const opening = add(who, 'p');
+add(opening, 'mark', c.intro[0].replace('Hi, Manychat. ', ''));
+comment(who, 0);
+lines(who, c.intro.slice(1));
 const exhibit = section('exhibit');
 add(exhibit, 'blockquote', c.story);
 lines(exhibit, c.exhibit);
@@ -75,11 +81,11 @@ for (const [label, value] of c.ledger) {
 
 const receipts = section('stats');
 add(receipts, 'p', c.range);
-const band = add(receipts, 'div', '', 'grid band');
+const band = add(receipts, 'ul', '', 'receipt-lines');
 for (const [number, label] of c.stats) {
-  const card = add(band, 'div');
-  add(card, 'strong', number);
-  add(card, 'p', label);
+  const line = add(band, 'li');
+  add(line, 'strong', number);
+  line.append(' · ' + label);
 }
 
 comment(receipts, 1);
@@ -92,7 +98,7 @@ for (const [label, value] of c.work) {
 }
 const days = section('days');
 add(days, 'p', "By day 90, Sales and I should agree on what counts as a qualified opportunity and be able to say which campaigns are bringing them in.");
-const roadmap = add(days, 'div', '', 'grid roadmap');
+const roadmap = add(days, 'div', '', 'roadmap');
 for (const [period, heading, bullets] of c.days) {
   const card = add(roadmap, 'div');
   add(card, 'small', period);
