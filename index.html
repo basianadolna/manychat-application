@@ -84,12 +84,18 @@ mark{background:var(--mark);color:inherit;padding:1px 0}
 .receipt p{margin:0 0 4px}
 .receipt .meta{color:var(--muted);font-size:10pt}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 10px}
+.stat strong{font-size:15pt}
 .stat{background:var(--chip);border-radius:6px;padding:8px 10px;font-size:10pt}
 .stat strong{display:block;font-size:14pt}
 .fine{font-size:8pt;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:18px}
 .cta{margin:14px 0 8px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .cta .links{font-size:10pt;color:var(--muted)}
 
+.tldr{border:2px solid var(--ins);background:var(--ins-bg);border-radius:8px;padding:14px 16px 4px;margin:14px 0 6px}
+.tldr .big{font-size:15pt;line-height:1.35;font-weight:700;margin:0 0 12px}
+.tldr .closer{margin:10px 0 0;font-size:10.5pt}
+.tldr .stats{margin:0}
+.tldr .stat{background:#fff;border:1px solid #bfe3cb}
 /* cards */
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 11px;font-size:12.5px;line-height:1.4;box-shadow:0 1px 2px rgba(60,64,67,.12)}
 .card .who{display:flex;align-items:center;gap:7px;margin-bottom:3px;font-weight:700}
@@ -212,7 +218,15 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
       <h1>B2B Marketing Director</h1>
       <p class="byline">Basia Barbara Nadolna</p>
       <p><b>Location:</b> <span data-a="loc"><del>New York, NY</del> <ins>Brooklyn, NY</ins></span>. Hybrid, happily.</p>
-      <p class="lead">Hi, Manychat. Your job description is a shared doc, so I skipped the cover letter and left suggestions.</p>
+      <p>Hi, Manychat. Your job description is a shared doc, so I skipped the cover letter and left suggestions.</p>
+      <div class="tldr">
+        <p class="big"><mark data-a="pitch">I buy media for brands, and I’m also the creator brands pitch.</mark> That’s both sides of Manychat for Brands in one person.</p>
+        <div class="stats">
+          <div class="stat"><strong>$3M+</strong>in ad spend alone. Growth was the wider job.</div>
+          <div class="stat"><strong>5 roles in 5 years</strong>coordinator to Sr. Strategist &amp; Innovation Lead</div>
+          <div class="stat"><strong>100 leads a month</strong>the B2B pipeline number I own right now</div>
+        </div>
+      </div>
     </div>
     <aside class="notes" aria-label="Comments on the introduction">
       <div class="card sug" data-sug="loc" tabindex="0" data-for="loc">
@@ -220,17 +234,6 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
         <p class="what">Replace: <s>“New York, NY”</s> with <b>“Brooklyn, NY”</b></p>
         <div class="acts"><button data-accept data-track="accept_suggestion" data-label="loc">Accept</button><button data-reject data-track="reject_suggestion" data-label="loc">Reject</button></div>
       </div>
-    </aside>
-  </div>
-
-  <div class="row" data-section="who_i_am">
-    <div class="content">
-      <h2>WHO <span data-a="who"><del>WE ARE</del> <ins>I AM</ins></span><span class="caret" aria-hidden="true"><i>Basia</i></span></h2>
-      <p><mark data-a="pitch">I buy media for brands, and I’m also the creator brands pitch.</mark> That’s both sides of Manychat for Brands in one person.</p>
-      <p>I reached Sr. Strategist &amp; Innovation Lead after five roles in five years at a performance marketing agency, running growth end to end for B2B and consumer brands. The $3M+ in ad spend I managed is only the media. Now I run Just Basia Digital, a fractional growth practice.</p>
-      <p>I’ve helped grow companies with five-figure marketing budgets and companies with six-figure ones. I don’t discriminate. Each comes with its own challenges.</p>
-    </div>
-    <aside class="notes" aria-label="Comments on Who I am">
       <div class="card" tabindex="0" data-for="pitch">
         <div class="who"><span class="dot paid">PM</span>Paid media brain</div>
         <p>Can we see what happened after the click?</p>
@@ -238,11 +241,6 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
           <div class="who"><span class="dot creator">CB</span>Creator brain</div>
           <p>Yes. First, tell me what I just agreed to post.</p>
         </div>
-      </div>
-      <div class="card sug" data-sug="who" tabindex="0" data-for="who">
-        <div class="who"><span class="dot me">BN</span>Basia Barbara Nadolna</div>
-        <p class="what">Replace: <s>“WE ARE”</s> with <b>“I AM”</b></p>
-        <div class="acts"><button data-accept data-track="accept_suggestion" data-label="who">Accept</button><button data-reject data-track="reject_suggestion" data-label="who">Reject</button></div>
       </div>
     </aside>
   </div>
@@ -262,6 +260,21 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
         <div class="who"><span class="dot me">BN</span>Basia Barbara Nadolna</div>
         <p class="what">Add: <b>“THE SHORT VERSION”</b> for whoever has 30 seconds.</p>
         <div class="acts"><button data-accept data-track="accept_suggestion" data-label="short">Accept</button><button data-reject data-track="reject_suggestion" data-label="short">Reject</button></div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="row" data-section="who_i_am">
+    <div class="content">
+      <h2>WHO <span data-a="who"><del>WE ARE</del> <ins>I AM</ins></span><span class="caret" aria-hidden="true"><i>Basia</i></span></h2>
+      <p>I reached Sr. Strategist &amp; Innovation Lead after five roles in five years at a performance marketing agency, running growth end to end for B2B and consumer brands. Now I run Just Basia Digital, a fractional growth practice.</p>
+      <p>I’ve helped grow companies with five-figure marketing budgets and companies with six-figure ones. I don’t discriminate. Each comes with its own challenges.</p>
+    </div>
+    <aside class="notes" aria-label="Comments on Who I am">
+      <div class="card sug" data-sug="who" tabindex="0" data-for="who">
+        <div class="who"><span class="dot me">BN</span>Basia Barbara Nadolna</div>
+        <p class="what">Replace: <s>“WE ARE”</s> with <b>“I AM”</b></p>
+        <div class="acts"><button data-accept data-track="accept_suggestion" data-label="who">Accept</button><button data-reject data-track="reject_suggestion" data-label="who">Reject</button></div>
       </div>
     </aside>
   </div>
@@ -366,11 +379,6 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
     <div class="content">
       <h2>WHAT SUCCESS <span data-a="success"><del>LOOKS</del> <ins>LOOKED</ins></span> LIKE</h2>
       <p>You say creator marketing deserves receipts. So does a marketing hire.</p>
-      <div class="stats" data-a="numbers">
-        <div class="stat"><strong>$3M+</strong>in ad spend alone, across eight platforms</div>
-        <div class="stat"><strong>5 roles, 5 years</strong>coordinator to Sr. Strategist &amp; Innovation Lead</div>
-        <div class="stat"><strong>Up to 35%</strong>lift in retention and lifetime value from lifecycle flows built through my own company</div>
-      </div>
       <div class="receipt">
         <h3><span class="tag result">Result</span>Consumer brand, my client today</h3>
         <p class="meta">Meta, Google, email and SMS · Meta about $5K a month at baseline, about $4K in one peak-season week · Fall 2026</p>
@@ -389,10 +397,6 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
         <div class="who"><span class="dot me">BN</span>Basia Barbara Nadolna</div>
         <p class="what">Replace: <s>“LOOKS”</s> with <b>“LOOKED”</b></p>
         <div class="acts"><button data-accept data-track="accept_suggestion" data-label="success">Accept</button><button data-reject data-track="reject_suggestion" data-label="success">Reject</button></div>
-      </div>
-      <div class="card" tabindex="0" data-for="numbers">
-        <div class="who"><span class="dot paid">PM</span>Paid media brain</div>
-        <p>Every number here has a source. Ask me for it.</p>
       </div>
     </aside>
   </div>
