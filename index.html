@@ -67,15 +67,15 @@ del{color:var(--del)} .doctitle ins{color:var(--ins);text-decoration:none}
 .row:first-child .content{border-top:1px solid var(--line);padding-top:64px}
 .row:last-child .content{border-bottom:1px solid var(--line);padding-bottom:72px}
 .notes{padding-top:10px;display:flex;flex-direction:column;gap:8px;min-width:0}
-h1{font-size:23pt;font-weight:400;margin:0 0 4px;line-height:1.2}
-h2{font-size:10.5pt;font-weight:700;letter-spacing:.06em;margin:26px 0 9px;scroll-margin-top:150px;color:#444}
+h1{font-size:25pt;font-weight:400;margin:0 0 4px;line-height:1.2}
+h2{font-size:13pt;font-weight:700;letter-spacing:.01em;margin:34px 0 12px;scroll-margin-top:150px;color:#111}
 p{margin:0 0 9px}
 ul{margin:0 0 9px;padding-left:22px}
 li{margin:0 0 5px}
 del{color:var(--del);text-decoration:line-through;text-decoration-thickness:1.5px}
 ins{color:var(--ins);text-decoration:none;border-bottom:1px solid var(--ins)}
 mark{background:var(--mark);color:inherit;padding:1px 0}
-.byline{color:var(--muted);margin-bottom:14px}
+.byline{color:var(--muted);margin-bottom:16px}
 .lead b{font-weight:700}
 .quote{border-left:3px solid var(--line);padding:2px 0 2px 12px;color:#3c4043;font-style:italic}
 .tag.result{background:var(--ins-bg);color:var(--ins)} .tag.found{background:#fef3c7;color:#92400e}
@@ -84,10 +84,10 @@ mark{background:var(--mark);color:inherit;padding:1px 0}
 .cta{margin:14px 0 8px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .cta .links{font-size:10pt;color:var(--muted)}
 
-.lead-in{font-size:12.5pt;line-height:1.38;margin:14px 0 16px;font-weight:700}
-.lines p{margin:0 0 9px;line-height:1.45}
+.lead-in{font-size:13.5pt;line-height:1.4;margin:16px 0 20px;font-weight:700}
+.lines p{margin:0 0 11px;line-height:1.5}
 .lines p:last-child{margin-bottom:0}
-.big-lines p{font-size:11pt;margin:0 0 7px}
+.big-lines p{font-size:11.5pt;margin:0 0 9px}
 .lines b{color:#111}
 .pts p{margin:0 0 6px}
 .meta{color:var(--muted);font-size:10pt;margin:0 0 4px}
@@ -163,7 +163,7 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
   h1{font-size:18pt}
   .row{gap:9px}
   .card{font-size:9.5px;padding:5px 6px;line-height:1.34}
-  .card .dot{width:19px;height:19px;font-size:9px}
+  .card .dot{width:21px;height:21px;font-size:10px}
   .card .who{gap:5px;margin-bottom:2px}
   .card .who small{display:none}
   .acts button{padding:1px 6px;font-size:9px}
@@ -172,11 +172,21 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
   .row{grid-template-columns:minmax(0,1fr);gap:0}
   .notes{padding:0 14px;background:var(--page);border-left:1px solid var(--line);border-right:1px solid var(--line)}
   .notes .card.open{margin:2px 0 12px;border-left:3px solid #f2b600;border-radius:4px 8px 8px 4px;box-shadow:none}
-  .content{padding:5px 16px 4px}
-  .row:first-child .content{padding-top:18px}
+  .content{padding:10px 18px 8px}
+  body{font-size:11.5pt}
+  h1{font-size:26pt;margin-bottom:8px}
+  h2{font-size:15pt;margin:34px 0 12px}
+  .lead-in{font-size:14pt;margin:18px 0 20px}
+  .big-lines p{font-size:12pt;margin:0 0 12px}
+  .lines p{margin:0 0 13px;line-height:1.5}
+  .quote{font-size:11.5pt}
+  .row:first-child .content{padding-top:22px}
   .menus,.typing{display:none}
   .hint{padding:0 12px 5px;font-size:10px}
-  .tools{margin:4px 8px 6px;padding:4px 10px}
+  .tools{margin:4px 8px 8px;padding:5px 12px;font-size:12px}
+  .tools > span:not(.mode){display:none}
+  .tools .sep{display:none}
+  .hint{font-size:11px}
   .bar{padding:7px 12px 4px}
   .doctitle{font-size:15px}
   .t-long{display:none}
@@ -184,10 +194,10 @@ dialog::backdrop{background:rgba(32,33,36,.45)}
   .fab{display:none}
   .canvas{padding:8px 0 40px}
   h2{margin-top:14px}
-  .card{font-size:11px;padding:8px 10px}
+  .card{font-size:12px;padding:10px 12px;line-height:1.45}
   .card .reply{margin-top:4px;padding-top:4px}
   .acts{gap:4px;margin-top:4px}
-  .acts button{padding:3px 9px;font-size:11px}
+  .acts button{padding:4px 11px;font-size:12px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.caret{animation:none}}
 @media print{.chrome,.notes,.toast,.fab,.track{display:none}.row{display:block}.content{border:0;padding:0 0 8px}}
