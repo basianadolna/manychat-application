@@ -1,0 +1,69 @@
+*{box-sizing:border-box}
+:root{color:#21152d;background:#faf5ee;font:16px/1.55 system-ui,sans-serif}
+body{margin:0}
+.chrome{padding:14px clamp(14px,4vw,55px);background:#fff;border-bottom:1px solid #ddd2df;display:grid;grid-template-columns:1fr auto;gap:5px 12px;align-items:center;font-size:.85rem}
+.avatars,.tools,.actions{display:flex;align-items:center;gap:12px}
+.avatars span{background:#eadcff;border-radius:50%;display:grid;place-items:center;width:33px;height:33px;font-weight:800}
+.tools{grid-column:1/-1;white-space:pre;position:relative}
+.saved{margin-left:auto}
+summary,button{cursor:pointer}
+.versions{position:absolute;z-index:1;top:100%;left:0;background:white;padding:14px 28px;box-shadow:0 3px 14px #21152d33}
+main{background:#fff;width:min(100% - 24px,820px);margin:30px auto 70px;padding:clamp(17px,5vw,64px);box-shadow:0 1px 12px #32243c19}
+h1,h2,h3,p{margin-top:0}
+h1,h2{font-family:Georgia,serif;line-height:1.12}
+h1{font-size:clamp(2.25rem,6vw,4.1rem);letter-spacing:-.06em;margin-bottom:.18em}
+h2{font-size:clamp(1.65rem,4vw,2.4rem);margin-bottom:.6em}
+h3{line-height:1.2}
+.kicker,.typing,.byline{color:#633183}
+.kicker{font-weight:800;text-transform:uppercase;letter-spacing:.09em}
+.typing{font-size:.8rem}
+section{position:relative;margin:34px 0}
+blockquote,.comment{margin:12px 0;padding:14px;background:#f4e5ff;border-left:4px solid #7031a0}
+blockquote{background:#fce2bc;border-color:#a44622;font-weight:700}
+.comment{font-size:.85rem;transition:opacity .2s}
+.comment p{margin:5px 0}
+.resolved{opacity:0;pointer-events:none;height:0;margin:0;padding:0;overflow:hidden}
+table{width:100%;border-collapse:collapse;text-align:left}
+th,td{vertical-align:top;padding:9px;border-bottom:1px solid #ded2e5}
+thead{background:#f4e5ff}
+tbody th{width:33%}
+.grid{display:grid;gap:9px;margin:12px 0}
+.grid>div{padding:14px;background:#f1e4ff}
+.band>div:nth-child(2){background:#ffded2}
+.band>div:nth-child(3){background:#d4efdb}
+.band strong{font-size:2.1rem;line-height:1}
+.band p{margin:8px 0 0}
+dd{margin:0 0 12px}
+dt{font-weight:800}
+.roadmap ul,.offer ul{padding-left:20px}
+.roadmap small{font-weight:800;color:#633183}
+.fine{font-size:.85rem}
+.fine h2{font:inherit;font-weight:800}
+.actions{flex-wrap:wrap;margin-bottom:18px}
+button,.primary{font:inherit;border:1px solid #713394;border-radius:5px;background:white;color:#55236f;padding:5px 10px}
+.primary{background:#632689;color:white;text-decoration:none}
+a{color:#55236f}
+:focus-visible{outline:3px solid #9d3c1a;outline-offset:3px}
+@media(min-width:690px){.grid{grid-template-columns:repeat(3,1fr)}.work dl{display:grid;grid-template-columns:1fr 1.8fr;gap:6px 18px}}
+@media(min-width:1300px){main{margin-left:calc(50% - 510px)}.comment{position:absolute;top:35px;left:calc(100% + 85px);width:180px}}
+@media(max-width:580px){.menu,.saved{display:none}main{margin-top:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+@page{size:letter;margin:.5in}
+@media print{
+:root{background:white;font-size:9pt;line-height:1.28}
+.chrome,.typing,.actions button,.exhibit,.work,.offer,.fine,.comment button,.status{display:none}
+main{width:auto;margin:0;padding:0;box-shadow:none}
+h1{font-size:25pt}
+h2{font-size:14pt}
+section{margin:12px 0}
+p,ul{margin-bottom:5px}
+th,td{padding:4px}
+.grid{grid-template-columns:repeat(3,1fr);break-inside:avoid}
+.grid>div,.comment{padding:5px}
+.comment{position:static;width:auto;margin:4px 0;font-size:7pt}
+.comment p{display:inline;margin-left:5px}
+.resolved{height:auto;opacity:1}
+.band strong{font-size:16pt}
+.actions a{border:0;background:white;color:#21152d;padding:0}
+.actions a:first-child::after{content:" · basia@justbasiadigital.com"}
+}
